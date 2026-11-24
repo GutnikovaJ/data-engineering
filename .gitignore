@@ -27,3 +27,6 @@ __pycache__/
 *.swo
 *~
 *.tmp
+
+# macOS
+.DS_Store
